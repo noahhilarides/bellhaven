@@ -1,0 +1,3 @@
+# Runs every day at 6:00 AM. Install with: crontab -e  (paste the line below)
+# Assumes this folder is at ~/bellhaven. It only queues proposals; it never writes to the CRM.
+0 6 * * * cd "$HOME/bellhaven" && /Library/Frameworks/Python.framework/Versions/3.8/bin/python3 pipeline.py >> pipeline.log 2>&1
